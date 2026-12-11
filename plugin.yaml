@@ -1,0 +1,7 @@
+name: skill-size-guard
+version: 0.1.0
+description: Keeps skill lessons from being lost to the 100,000-character skill file limit. Journals the full text of every size-refused skill save and tells the agent where to save it whole; warns when a skill file passes 60,000 characters.
+author: ARegalado1
+requires_hermes: ">=1.0.0"
+provides_hooks:
+  - transform_tool_result
